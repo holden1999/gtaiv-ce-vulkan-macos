@@ -1,0 +1,32 @@
+Third-party notices
+
+DXVK
+----
+dist/vulkan.dll is a modified 32-bit Windows build of DXVK 1.10.3 from the
+DXVK-macOS fork by alexhohn:
+
+  https://github.com/alexhohn/DXVK-macOS
+  tag v1.10.3-metal-d3d9-1
+
+DXVK is Copyright (c) 2017-2023 Philip Rebohle and contributors, licensed
+under the zlib license:
+
+  https://github.com/doitsujin/dxvk/blob/master/LICENSE
+
+MoltenVK is Copyright (c) 2015-2023 The Brenwill Workshop Ltd., licensed
+under the Apache License 2.0.
+
+FusionFix is a separate project by ThirteenAG, not included in this
+repository:
+
+  https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix
+
+Modifications to this build:
+
+- Optional Vulkan features are requested only when the physical device
+  reports support, specifically geometryShader and shaderCullDistance.
+- A runtime mask, DXVK_METAL_PERMUTE, selects optional Metal-backed features.
+  See docs/TECHNICAL.md for the bit table.
+- The ZIP archive contains the 32-bit PE build used by GTAIV.exe.
+
+No game assets are included.
